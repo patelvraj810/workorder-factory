@@ -8,7 +8,7 @@ what I still do before submitting.
 
 | Time (ET, 23 Nov 2026) | What | Who |
 |---|---|---|
-| 22:06 | Read the brief + job post. Decide the definition ("contract around every change") and the prototype slice | Me + agent |
+| 22:06 | Read the brief. Decide the definition ("contract around every change") and the prototype slice | Me + agent |
 | 22:08 | Plan agreed: problems in order, prototype = work-order CLI + gate + ledger, 4-hour timebox | Agent proposed, me approved |
 | 22:08–22:10 | Synthetic order-validation service, AGENTS.md, factory.toml, CODEOWNERS, human-owned invariants | Agent |
 | 22:10–22:14 | Harness: policy, ledger, git ops, work-order files, prompts, agent backends + guard, gate, CLI | Agent |
@@ -50,7 +50,7 @@ what I still do before submitting.
   the invariant under my name before the agent fixed the code.
 - **WO-002:** the agent drafted the margin invariant from my rule; I read it and own it before it runs.
 - **Read the two files that matter most line by line:** `factory/agents.py` (the guard) and
-  `factory/gate.py`. If I have to defend one thing in the interview, it's these.
+  `factory/gate.py`. If I have to defend one thing in a review, it's these.
 - **Round 5 decisions:** make it public; make it usable without a terminal (you talk to Claude in VS Code
   or the desktop app); pick 3 of the proposed items and say no to the rest; keep **one repo, not two**,
   so one `git clone` runs the whole story (factory + the sample project it works on).
@@ -131,4 +131,4 @@ Claude skill and the local dashboard are the first step).
 - Claude (agent session with shell + file tools) for planning, code, tests, docs.
 - Claude Agent SDK (Python) as the agent runtime inside the factory.
 - pytest, Hypothesis (property tests), bandit (SAST), git worktrees.
-- No internal or confidential material from FTMO, OANDA, or any employer. All data synthetic.
+- No internal or confidential material from any employer. All data synthetic.
