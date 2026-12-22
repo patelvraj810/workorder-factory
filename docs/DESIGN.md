@@ -1,5 +1,5 @@
 # The Work-Order Factory
-### A software factory design for FTMO & OANDA — AI Engineer case study
+### A software factory design: case study
 
 > **In one line:** a software factory is a *contract around every change*. A human owns the intent
 > and the rules that must never break. Agents do the work. Independent checks judge it before a
